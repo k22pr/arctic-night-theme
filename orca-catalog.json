@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "Arctic Night Theme",
+  "owner": "k22pr",
+  "plugins": [
+    {
+      "id": "k22pr.arctic-night-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/k22pr/arctic-night-theme.git",
+        "ref": "master",
+        "path": "orca"
+      },
+      "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
+      "categories": [
+        "themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.7",
+          "commit": "52791ae21d686e176d0d2be2b6ba4e3e6e365fa5",
+          "contentHash": "63f8a769971124fc1d2b4cbc88e7c892543f8fe67d6896f30a9888a2cca08472",
+          "execution": "data",
+          "minimumOrca": "1.4.260",
+          "name": "Arctic Night Theme",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Arctic Night"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Arctic Night"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "orca/icon.png",
+              "alt": "Arctic Night Theme",
+              "sha256": "651085e90d38308f979cdaeeea0e174c70791a5829be6f3d79f47b46e4b57a9d",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/k22pr/arctic-night-theme"
+        }
+      ]
+    }
+  ]
+}
