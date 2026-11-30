@@ -59,3 +59,9 @@ typings/
 
 # next.js build output
 .next
+
+# Serena (local tool config)
+.serena/
+
+# VSIX builds are published to the Marketplace, not committed
+*.vsix

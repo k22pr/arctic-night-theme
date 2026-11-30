@@ -7,7 +7,7 @@
     "url": "https://github.com/k22pr/arctic-night-theme"
   },
   "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "engines": {
     "vscode": "^1.96.0"
   },
@@ -15,8 +15,9 @@
     "Themes"
   ],
   "scripts": {
-    "package": "vsce package",
-    "publish": "vsce publish"
+    "package": "vsce package --no-dependencies",
+    "publish": "vsce publish --no-dependencies",
+    "build:orca": "bun scripts/build-orca.ts"
   },
   "contributes": {
     "themes": [
@@ -26,5 +27,8 @@
         "path": "./themes/ksPr-color-theme.json"
       }
     ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
   }
 }

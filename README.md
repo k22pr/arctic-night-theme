@@ -33,6 +33,33 @@ For the best experience, we recommend these settings:
 }
 ```
 
+## Orca
+
+Arctic Night also ships as an [Orca](https://github.com/stablyai/orca) theme plugin in [`orca/`](orca)
+(app theme and terminal palette; needs Orca 1.4.260 or later).
+[Open in Orca](https://orca.dev/plugins/k22pr.arctic-night-theme?catalog=community), or:
+
+```sh
+orca plugin install k22pr.arctic-night-theme   # from Orca's community catalog
+orca plugin install ./orca                     # from a clone of this repository
+```
+
+Then choose **Arctic Night** under Settings → Appearance; its terminal colors are offered alongside it.
+
+## Development
+
+Requires [Bun](https://bun.sh).
+
+```sh
+bun install
+bun run package      # build the .vsix
+bun run build:orca   # regenerate orca/ from themes/ksPr-color-theme.json
+bun test             # check orca/ is up to date and its main color pairs pass Orca's contrast floors
+orca plugin validate orca   # Orca's own schema check
+```
+
+Run `bun run build:orca` after every theme change, and commit `orca/` with it.
+
 ## Contributing
 
 Issues and Pull Requests are welcome!
