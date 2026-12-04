@@ -19,8 +19,8 @@
       "releases": [
         {
           "version": "1.0.8",
-          "commit": "72cc6c9ee57eb2cf1236f81e3e73fe9797925042",
-          "contentHash": "2b51189ba99656893127abe99eb2f5a11e80eb1b4c907dbf2a0123917faf6c58",
+          "commit": "0d60bf9b39177694985d0cd291a042f4706e492c",
+          "contentHash": "6728d93e2f65cda97beee3e97634031bc13a71d502303dc27a85310f489b3682",
           "execution": "data",
           "minimumOrca": "1.4.260",
           "name": "Arctic Night Theme",
@@ -44,8 +44,8 @@
             },
             "cover": {
               "path": "orca/images/cover.jpg",
-              "alt": "Arctic Night Theme for Orca over a blue aurora and a snowy Arctic fjord",
-              "sha256": "5833e0a46f300f154786a83f201d42a74df176c796763cf86540fd6238208ec1",
+              "alt": "Arctic Night cover with a blue aurora, an editor code sample, and standard and bright ANSI swatches",
+              "sha256": "d4eea626dcbc2e9832bac698801f738a7733f700c692f06fcac41838f6d9c7a5",
               "width": 1600,
               "height": 1000
             },
