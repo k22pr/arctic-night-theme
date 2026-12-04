@@ -19,7 +19,7 @@
       "releases": [
         {
           "version": "1.0.8",
-          "commit": "0d60bf9b39177694985d0cd291a042f4706e492c",
+          "commit": "212698c919fb0b6079fe4823c6571e66d6830d56",
           "contentHash": "6728d93e2f65cda97beee3e97634031bc13a71d502303dc27a85310f489b3682",
           "execution": "data",
           "minimumOrca": "1.4.260",
