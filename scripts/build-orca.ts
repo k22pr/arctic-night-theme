@@ -118,11 +118,24 @@ export async function buildOrca(): Promise<Record<string, string>> {
     manifestVersion: 2,
     id: pkg.name,
     name: pkg.displayName,
-    version: pkg.version,
-    description: pkg.description,
+    // Orca can ship listing updates independently of the VS Code extension.
+    version: "1.0.8",
+    description:
+      "A minimal dark theme for Orca with deep charcoal surfaces and cool blue accents. Includes editor syntax highlighting and a matching terminal palette.",
     license: "MIT",
     repository: pkg.repository.url,
     icon: "icon.png",
+    cover: {
+      path: "images/cover.jpg",
+      alt: "Arctic Night Theme for Orca over a blue aurora and a snowy Arctic fjord",
+    },
+    screenshots: [
+      {
+        path: "images/palette.png",
+        alt: "Arctic Night editor syntax, terminal output, and standard and bright ANSI color swatches",
+        caption: "Editor syntax and terminal palette",
+      },
+    ],
     engines: { orca: ">=1.4.260" },
     execution: "data",
     contributes: {

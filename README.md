@@ -35,8 +35,9 @@ For the best experience, we recommend these settings:
 
 ## Orca
 
-Arctic Night also ships as an [Orca](https://github.com/stablyai/orca) theme plugin in [`orca/`](orca)
+Arctic Night also ships as an [Orca](https://github.com/stablyai/orca) theme plugin
 (app theme and terminal palette; needs Orca 1.4.260 or later).
+[See the Orca theme preview and setup guide](orca/README.md).
 [Open in Orca](https://orca.dev/plugins/k22pr.arctic-night-theme?catalog=community), or:
 
 ```sh
