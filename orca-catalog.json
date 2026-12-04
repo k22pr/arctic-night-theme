@@ -12,11 +12,56 @@
         "ref": "master",
         "path": "orca"
       },
-      "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
+      "description": "A minimal dark theme for Orca with deep charcoal surfaces and cool blue accents. Includes editor syntax highlighting and a matching terminal palette.",
       "categories": [
         "themes"
       ],
       "releases": [
+        {
+          "version": "1.0.8",
+          "commit": "72cc6c9ee57eb2cf1236f81e3e73fe9797925042",
+          "contentHash": "2b51189ba99656893127abe99eb2f5a11e80eb1b4c907dbf2a0123917faf6c58",
+          "execution": "data",
+          "minimumOrca": "1.4.260",
+          "name": "Arctic Night Theme",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Arctic Night"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Arctic Night"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "orca/icon.png",
+              "alt": "Arctic Night Theme",
+              "sha256": "651085e90d38308f979cdaeeea0e174c70791a5829be6f3d79f47b46e4b57a9d",
+              "width": 512,
+              "height": 512
+            },
+            "cover": {
+              "path": "orca/images/cover.jpg",
+              "alt": "Arctic Night Theme for Orca over a blue aurora and a snowy Arctic fjord",
+              "sha256": "5833e0a46f300f154786a83f201d42a74df176c796763cf86540fd6238208ec1",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "orca/images/palette.png",
+                "alt": "Arctic Night editor syntax, terminal output, and standard and bright ANSI color swatches",
+                "sha256": "c7b9b589cc33f83ebea0ac056073dd915f716940732b038b3c8665a056c91f57",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/k22pr/arctic-night-theme"
+        },
         {
           "version": "1.0.7",
           "commit": "52791ae21d686e176d0d2be2b6ba4e3e6e365fa5",
