@@ -2,7 +2,7 @@
 
 A minimal dark theme with charcoal surfaces and cool blue accents, inspired by the Arctic night sky.
 
-![Arctic Night Theme for Orca over a blue aurora and a snowy Arctic fjord](images/cover.jpg)
+![Arctic Night cover with a blue aurora, an editor code sample, and standard and bright ANSI swatches](images/cover.jpg)
 
 ## What it adds
 

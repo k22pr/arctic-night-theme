@@ -127,7 +127,7 @@ export async function buildOrca(): Promise<Record<string, string>> {
     icon: "icon.png",
     cover: {
       path: "images/cover.jpg",
-      alt: "Arctic Night Theme for Orca over a blue aurora and a snowy Arctic fjord",
+      alt: "Arctic Night cover with a blue aurora, an editor code sample, and standard and bright ANSI swatches",
     },
     screenshots: [
       {
