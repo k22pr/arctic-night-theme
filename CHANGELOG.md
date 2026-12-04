@@ -1,9 +1,5 @@
 # Change Log
 
-All notable changes to the "spr-theme" extension will be documented in this file.
+## 1.0.8
 
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
-
-## [Unreleased]
-
-- Initial release
+- Added an Orca theme preview and setup guide to the extension overview.

@@ -37,15 +37,18 @@ For the best experience, we recommend these settings:
 
 Arctic Night also ships as an [Orca](https://github.com/stablyai/orca) theme plugin
 (app theme and terminal palette; needs Orca 1.4.260 or later).
+
+[![Arctic Night cover with a blue aurora, an editor code sample, and standard and bright ANSI swatches](orca/images/cover.jpg)](https://orca.dev/plugins/k22pr/arctic-night-theme)
+
 [See the Orca theme preview and setup guide](orca/README.md).
-[Open in Orca](https://orca.dev/plugins/k22pr.arctic-night-theme?catalog=community), or:
+[View the Orca plugin page](https://orca.dev/plugins/k22pr/arctic-night-theme), or:
 
 ```sh
 orca plugin install k22pr.arctic-night-theme   # from Orca's community catalog
 orca plugin install ./orca                     # from a clone of this repository
 ```
 
-Then choose **Arctic Night** under Settings → Appearance; its terminal colors are offered alongside it.
+Choose **Arctic Night** in **Settings → Appearance** for the app theme and **Settings → Terminal** for the terminal theme.
 
 ## Development
 
